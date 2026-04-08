@@ -1,16 +1,7 @@
 # pharmacy
 
-A new Flutter project.
+Pharmacy is a mobile app for pharmacy and inventory management, allowing users to find nearby pharmacies with available medicines using location-based search.
 
-## Getting Started
+## Demo Video
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Watch the demo video on Facebook: [Demo on Facebook](https://www.facebook.com/share/v/1GPLnrvFmu/)
